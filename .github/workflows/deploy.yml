@@ -1,0 +1,62 @@
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:      # adds a "Run workflow" button in the Actions tab
+
+concurrency: deploy       # one deploy at a time
+
+env:
+  HUGO_VERSION: "0.170.1"
+  SSH_HOST: ssh.mihirniyogi.com
+  SSH_USER: mihir
+  SITE_DIR: /var/www/blog # nginx root must be $SITE_DIR/current
+  KEEP_RELEASES: 5
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 1. Checkout
+        uses: actions/checkout@v4
+
+      - name: 2. Set up Hugo
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: ${{ env.HUGO_VERSION }}
+
+      - name: 3. Build site
+        run: hugo --minify
+
+      - name: 4. Install cloudflared
+        run: |
+          curl -fsSL -o cloudflared.deb https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64.deb
+          sudo dpkg -i cloudflared.deb
+
+      - name: 5. Configure SSH
+        env:
+          DEPLOY_KEY: ${{ secrets.DEPLOY_KEY }}
+          KNOWN_HOSTS: ${{ secrets.KNOWN_HOSTS }}
+          CF_ID: ${{ secrets.CF_ACCESS_CLIENT_ID }}
+          CF_SECRET: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$DEPLOY_KEY" > ~/.ssh/id_ed25519 && chmod 600 ~/.ssh/id_ed25519
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          cat > ~/.ssh/config <<EOF
+          Host $SSH_HOST
+            User $SSH_USER
+            ProxyCommand cloudflared access ssh --hostname %h --service-token-id $CF_ID --service-token-secret $CF_SECRET
+          EOF
+          chmod 600 ~/.ssh/config
+
+      - name: 6. Upload release
+        run: rsync -a --delete public/ "$SSH_HOST:$SITE_DIR/releases/$GITHUB_SHA/"
+
+      - name: 7. Go live and prune old releases
+        run: |
+          ssh "$SSH_HOST" "cd $SITE_DIR \
+            && ln -sfn releases/$GITHUB_SHA current.tmp \
+            && mv -T current.tmp current \
+            && ls -1dt releases/* | tail -n +$((KEEP_RELEASES + 1)) | xargs -r rm -rf"
