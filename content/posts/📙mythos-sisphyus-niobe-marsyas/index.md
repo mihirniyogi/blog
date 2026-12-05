@@ -32,7 +32,7 @@ The story of Niobe is one that depicts her tragic downfall as a result of _hubri
 
 <figure class="picture picture-medium"><img src="niobe_weeping_rock.jpg" alt="Picture of Niobe's Rock by Carole Raddato"><figcaption>Picture of Niobe's Rock by Carole Raddato (Public Domain, via Wikimedia Commons)</figcaption></figure>
 
-Hubris - Marsyas
+### Hubris - Marsyas
 
 The downfall from hubris continues! Marsyas the satyr picked up an instrument that Athena had invented, cursed and thrown down to Earth. He played the _aulos_ so well that he drunkenly challenged Apollo, god of the lyre. After Apollo outplayed Marsyas, as impartially judged by the Muses, he decided a befitting punishment was to _tear the literal skin off his body;_ the title "The Flaying of Marsyas" says it all. _No mortal is above the gods_. And the gods are violent as hell.
 
