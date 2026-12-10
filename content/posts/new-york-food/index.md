@@ -6,7 +6,7 @@ tags:
   - food
   - new york
   - coffee
-summary: ''
+summary: My mouth is happy :)
 ---
 
 This started as a day 1/2 recap but I think it's better to segregate my ideas based on themes. Firstly, food! The friend I'm staying with introduced me to so much good food and my mouth has been very happy. 
