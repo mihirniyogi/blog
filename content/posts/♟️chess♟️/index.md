@@ -6,6 +6,7 @@ tags:
   - chess
   - community
   - exchange
+  - australia
 summary: ''
 ---
 
