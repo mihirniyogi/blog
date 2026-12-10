@@ -10,6 +10,19 @@ display_url: https://blog.mihirniyogi.com
 media_folder: static/images
 public_folder: /images
 
+# Shrink phone photos in the browser before they are committed.
+# Full-size photos (4-5 MB each) make the save request to GitHub so big
+# that it times out, which shows up as "Failed to fetch". Converting also
+# strips Exif metadata, including the GPS location phones embed.
+media_libraries:
+  all:
+    transformations:
+      raster_image:
+        format: webp
+        quality: 85
+        width: 2048
+        height: 2048
+
 collections:
   - name: posts
     label: Posts
