@@ -11,7 +11,7 @@ summary: My mouth is happy :)
 
 This started as a day 1/2 recap but I think it's better to segregate my ideas based on themes. Firstly, food! The friend I'm staying with introduced me to so much good food and my mouth has been very happy. 
 
-#### bagels, cookies, pancakes
+### bagels, cookies, pancakes
 
 We start off our journey at Apollo Bagels. One wouldn't think much of a bagel place - usually it's breads, cream cheese and spring onions if you're lucky. Oh but this - THIS - was an experience and a half. You bite into one of their tomato/smoked salmon bagels and your eyes widen, then close to shut off all senses to _really_ hone in to the taste of olive oil, capers and dill. It was salty, savoury even. The bread and cream cheese were themselves of top quality. You will need a drink to wash it down though - once you get to the 2nd piece you feel a little _jelak_ (Malay slang for when a flavour is so rich you start getting sick of it). 
 
@@ -21,7 +21,7 @@ Immediately after we went to Culture Espresso and did not in fact drink coffee. 
 
 Then the pancakes at Golden Hof, a Korean spot. Every bite oozed of salted butter and syrup. Oh em gee. 
 
-#### burgers, coffee, pizza, pudding
+### burgers, coffee, pizza, pudding
 
 Day 2 started with 7th street burgers - uh the best vegetarian cheeseburger I've ever had, arguably better than shake shack - and Toby's Estate, with an exceptional Toby's Latte because its Australian-based, and we only trust Australian roasters of course :D. I ended up going to a Toby's Estate _again_ another day because their latte is that good. Unfortunately, the West Village outlet did not have the bagel I was hoping for so I got a croissant, which was perfect.
 
@@ -33,9 +33,9 @@ L'industrie pizza had a _loooong_ queue but they were efficient. Orders were bei
 
 <figure class="picture picture-small"><img src="pudding.jpg" alt="pudding"><figcaption>Classic Banana Pudding from Magnolia Bakery</figcaption></figure>
 
-#### final thoughts
+### final thoughts
 
 There's obviously a lot of classically good food in New York. I think interacting with service workers gives one quite a strong impression of the people already. My immediate reaction is that New Yorkers are a very loud (and proud) people. Everything in this city is very in-your-face, headstrong, big, loud and unapologetic. Perhaps I'll phrase it better and with more examples of what I mean in an upcoming post. 
 
 > [!IMPORTANT]
-> Oh yea the breadsticks at Apollo absolutely slap
+> Oh yea the breadsticks at Olive Garden absolutely slap
