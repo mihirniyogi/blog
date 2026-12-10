@@ -51,8 +51,16 @@ jobs:
           EOF
           chmod 600 ~/.ssh/config
 
+      # Each release goes into a new, empty folder, so a plain rsync re-sends
+      # the whole site every time. --link-dest compares against the live
+      # release and only sends what changed; unchanged files are reused on
+      # the Rock. --checksum compares contents, because a fresh checkout and
+      # build give every file a new timestamp. -z compresses text in transit.
       - name: 6. Upload release
-        run: rsync -a --delete public/ "$SSH_HOST:$SITE_DIR/releases/$GITHUB_SHA/"
+        run: |
+          rsync -az --delete --checksum \
+            --link-dest="$SITE_DIR/current/" \
+            public/ "$SSH_HOST:$SITE_DIR/releases/$GITHUB_SHA/"
 
       - name: 7. Go live and prune old releases
         run: |

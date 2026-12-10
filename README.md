@@ -81,7 +81,7 @@ The workflow is [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml). 
 1. It runs on every push to `main`, or by hand with **Run workflow** in the Actions tab. Only one deploy runs at a time.
 2. GitHub installs the pinned Hugo version and builds the site with `hugo --minify`.
 3. It connects to the Rock over SSH at `ssh.mihirniyogi.com`. That connection also goes through the Cloudflare Tunnel, behind Cloudflare Access, so the router still has no open ports.
-4. `public/` is uploaded with rsync into a new folder, `/var/www/blog/releases/<commit>/`.
+4. `public/` is uploaded with rsync into a new folder, `/var/www/blog/releases/<commit>/`. Only files that changed since the live release are sent; unchanged ones are reused from it on the Rock.
 5. The `/var/www/blog/current` symlink is switched to the new release in one step, so visitors never see a half-uploaded site. Only the 5 newest releases are kept.
 
 #### On the Rock
