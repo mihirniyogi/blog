@@ -2,7 +2,10 @@
 title: Musical Movies (+ Review of Notre Dame)
 date: 2026-05-29T00:27:00
 draft: false
-tags: []
+tags:
+  - exchange
+  - australia
+  - musicals
 summary: rediscovering my inner child 🙌
 ---
 
