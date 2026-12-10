@@ -1,5 +1,5 @@
 ---
-title: 🥯new york eats🥯
+title: food in nyc!
 date: 2026-12-10T14:50:00
 draft: false
 tags:
