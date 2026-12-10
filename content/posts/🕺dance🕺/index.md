@@ -5,6 +5,8 @@ draft: false
 tags:
   - dancing
   - community
+  - exchange
+  - australia
 summary: ''
 ---
 
