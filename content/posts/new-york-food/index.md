@@ -1,10 +1,11 @@
 ---
-title: food in nyc!
+title: Food in nyc!
 date: 2026-12-10T14:50:00
 draft: false
 tags:
   - food
   - new york
+  - coffee
 summary: ''
 ---
 
